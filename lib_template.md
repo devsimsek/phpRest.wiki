@@ -1,3 +1,17 @@
+## Library Info
+
+ Name:        
+ Description: 
+ Package:     
+ Subpackage:  
+ File:        
+ Version:     v
+ Author:      
+ Copyright:   
+ License:     
+ Link:        
+ Since:       
+
 ## Library Registration Info;
 ```json
 {
