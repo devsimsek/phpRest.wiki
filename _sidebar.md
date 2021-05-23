@@ -9,10 +9,6 @@ Pages Will Be Added Soon... <br>
   * [Curl](lib_Curl)
   * [Uri](lib_Uri)
   * [Template](lib_template)
-* [Core Libraries](Core_Libraries)
-  * [Cli](lib_Cli)
-  * [Loader](lib_Loader)
-  * [Router](lib_Router)
 * [Helpers](Helpers)
 
 **Routing**
