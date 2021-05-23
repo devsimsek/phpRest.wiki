@@ -2,7 +2,7 @@
 Pages Will Be Added Soon... <br>
 **Getting Started**
 * [Install](Install)
-* [Basics](Basics)
+* [Usage](Usage)
 * [Handlers](Handlers)
 * [Libraries](Libraries)
   * [Database](lib_Database)
