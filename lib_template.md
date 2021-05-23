@@ -1,16 +1,25 @@
-## Library Info
-
- Name:        
- Description: 
- Package:     
- Subpackage:  
- File:        
- Version:     v
- Author:      
- Copyright:   
- License:     
- Link:        
- Since:       
+<h2>Library Info</h2>
+Name:        
+<br>
+Description: 
+<br>
+Package:     
+<br>
+Subpackage:  
+<br>
+File:        
+<br>
+Version:     v
+<br>
+Author:      
+<br>
+Copyright:   
+<br>
+License:     
+<br>
+Link:        
+<br>
+Since:           
 
 ## Library Registration Info;
 ```json
