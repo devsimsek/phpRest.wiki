@@ -34,7 +34,7 @@ Use this template to avoid errors;
     }
 ```
 
-## How to use helper functions?
+<h2>How to use helper functions?</h2>
 
 You can use these helper functions in your handlers.
 You just need to load your helpers first.
