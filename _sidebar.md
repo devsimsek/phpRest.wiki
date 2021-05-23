@@ -25,9 +25,9 @@ Pages Will Be Added Soon... <br>
 * [Built In Functions](Built-in-functions)
 
 **Tutorials**
-* [#1 Configuration](ex_1)
-* [#2 Creating Files](ex_2)
-* [#3 Connecting Database](ex_3)
+* [#1 Configuration](Tutorial-%231-Configuration)
+* [#2 Creating Files](Tutorial-%232-Creating-Files)
+* [#3 Connecting Database](Tutorial-%233-Connecting-Database)
 
 **Other**
 * [How can I help](How-can-I-help)
