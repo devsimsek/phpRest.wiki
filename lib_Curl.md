@@ -1,25 +1,25 @@
-## Library Info
- Name:        smskSoft Curl Library
-
- Description: Copyright smskSoft, mtnsmsk, devsimsek, Metin Şimşek.
-
- Package:     smskSoft-phpLibs
-
- Subpackage:  Curl
-
- File:        Curl.php
-
- Version:     v1.0
-
- Author:      devsimsek
-
- Copyright:   Copyright (c) 2021, smskSoft, mtnsmsk
-
- License:     https://opensource.org/licenses/MIT MIT License
-
- Link:        No External Link Specified
-
- Since:       Version 1.0
+<h2>Library Info</h2>
+Name:        smskSoft Curl Library
+<br>
+Description: Copyright smskSoft, mtnsmsk, devsimsek, Metin Şimşek.
+<br>
+Package:     smskSoft-phpLibs
+<br>
+Subpackage:  Curl
+<br>
+File:        Curl.php
+<br>
+Version:     v1.0
+<br>
+Author:      devsimsek
+<br>
+Copyright:   Copyright (c) 2021, smskSoft, mtnsmsk
+<br>
+License:     https://opensource.org/licenses/MIT MIT License
+<br>
+Link:        No External Link Specified
+<br>
+Since:       Version 1.0
 
 
 ## Library Registration Info;
