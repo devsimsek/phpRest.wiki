@@ -37,6 +37,8 @@ Pages Will Be Added Soon... <br>
 
 **Releases**
 * [Changelog](Changelog)
+* [Todo](Todo)
+* [Updates](Updates)
 
 ***
 
