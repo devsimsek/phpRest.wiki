@@ -35,6 +35,9 @@ Pages Will Be Added Soon... <br>
 * [Known Issues](Known-Conflicts)
 * [How To Upgrade](How-to-upgrade)
 
+**Releases**
+* [Changelog](Changelog)
+
 ***
 
 A great place to get help is from phpRest's Discord (Click the logo for invite link):
