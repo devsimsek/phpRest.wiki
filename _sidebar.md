@@ -24,6 +24,11 @@ Pages Will Be Added Soon... <br>
 * [How To](How_to)
 * [Built In Functions](Built-in-functions)
 
+**Tutorials**
+* [#1 Configuration](ex_1)
+* [#2 Creating Files](ex_2)
+* [#3 Connecting Database](ex_3)
+
 **Other**
 * [How can I help](How-can-I-help)
 * [Submitting a Bug](Submitting-a-Bug)
