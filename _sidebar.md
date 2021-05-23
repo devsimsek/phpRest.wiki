@@ -7,6 +7,7 @@ Pages Will Be Added Soon... <br>
 * [Libraries](Libraries)
   * [Database](lib_Database)
   * [Curl](lib_Curl)
+  * [Uri](lib_Uri)
 * [Core Libraries](Core_Libraries)
   * [Cli](lib_Cli)
   * [Loader](lib_Loader)
