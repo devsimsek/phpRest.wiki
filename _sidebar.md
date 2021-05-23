@@ -5,9 +5,13 @@ Pages Will Be Added Soon... <br>
 * [Basics](Basics)
 * [Handlers](Handlers)
 * [Libraries](Libraries)
-  * [Database](Database)
+  * [Database](lib_Database)
+  * [Curl](lib_Curl)
+* [Core Libraries](Core_Libraries)
+  * [Cli](lib_Cli)
+  * [Loader](lib_Loader)
+  * [Router](lib_Router)
 * [Helpers](Helpers)
-* [Cli](Cli)
 
 **Routing**
 * [How Is It Work?](Config)
