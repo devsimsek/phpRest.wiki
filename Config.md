@@ -1,4 +1,4 @@
-## How to create route?
+<h2>How to create route?</h2>
 
 Open index.php and locate 84. line. You should see something like this;
 ```
