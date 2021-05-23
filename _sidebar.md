@@ -15,7 +15,6 @@ Pages Will Be Added Soon... <br>
 * [How Is It Work?](Config)
 
 **Help**
-* [FAQ](FAQ)
 * [How to get help](How-to-get-help)
 
 **Advanced**
