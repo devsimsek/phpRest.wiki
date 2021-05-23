@@ -3,11 +3,11 @@ Pages Will Be Added Soon... <br>
 **Getting Started**
 * [Install](Install)
 * [Basics](Basics)
-* [Routers](Controllers)
-* [Views (SOON)](Views)
+* [Handlers](Handlers)
 * [Libraries](Libraries)
   * [Database](Database)
 * [Helpers](Helpers)
+* [Cli](Cli)
 
 **Routing**
 * [How Is It Work?](Config)
