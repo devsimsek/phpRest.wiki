@@ -1,5 +1,4 @@
 ## Library Info
-
  Name:        smskSoft Curl Library
 
  Description: Copyright smskSoft, mtnsmsk, devsimsek, Metin Şimşek.
