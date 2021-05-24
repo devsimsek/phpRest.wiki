@@ -10,6 +10,7 @@ Pages Will Be Added Soon... <br>
   * [Uri](lib_Uri)
   * [Template](lib_template)
 * [Helpers](Helpers)
+* [Built-in Classes](Built-in-Classes)
 
 **Routing**
 * [How Is It Work?](Config)
