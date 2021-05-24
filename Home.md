@@ -1,1 +1,2 @@
-All Pages Will Be Added Soon...
+Most of the wiki is now completed!
+Thank you for using phpRest on your project!
