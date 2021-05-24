@@ -2,6 +2,7 @@ phpRest has built-in classes can help you manage your code.
 
 # Response Class (Can Accessable in handler file)
 
+phpRest has a response class.
 
 ## Methods
 
