@@ -24,7 +24,10 @@ Pages Will Be Added Soon... <br>
 **Tutorials**
 * [#1 Configuration](Tutorial-%231-Configuration)
 * [#2 Creating Files](Tutorial-%232-Creating-Files)
-* [#3 Connecting Database](Tutorial-%233-Connecting-Database)
+* [#3 Creating Database](Tutorial-%233-Creating-Database)
+* [#4 Connecting Database](Tutorial-%234-Connecting-Database)
+* [#5 Coding Handlers](Tutorial-%235-Coding-Handlers)
+* [#6 Testing Rest Api](Tutorial-%236-Testing-Rest-Api)
 
 **Other**
 * [How can I help](How-can-I-help)
